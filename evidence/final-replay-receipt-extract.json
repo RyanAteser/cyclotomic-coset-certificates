@@ -1,0 +1,198 @@
+{
+  "status": "PASS_FINAL_CERTIFICATE_REPLAY",
+  "pin": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_sha256": "66b67c9a85d35b09fc4bfc47301a98791caa453d278652cb99d1712afae87019",
+  "exe_sha256": "0b985f994639a8ebd7f7857b40094a94521edd87d6ac8b598b85a8f307c1099d",
+  "slice_sha256": "b481dead7f3ec07c1f104f9c4b394220dad5f25881ea8dbfb72337573c247f29",
+  "log_sha256": "c94b0c0030aab005e97b273c48337c7f11da7caa8718f940b84681b875792cb3",
+  "owner_index_sha256": "d6d4d7eea7ac331b36a7c6a63576009247efd6dbadfd5c426d22907e1f861206",
+  "order_sha256": "00792cc4194a593c5d7e242d5bda77aca19e6f72999bad41cdfa04e3a660eefb",
+  "final_replays": [
+    "FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_3 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]",
+    "FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_7 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]",
+    "FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_9 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]",
+    "FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_11 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]",
+    "FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_13 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]"
+  ],
+  "heartbeat_policy": "2,000,000 kernel heartbeats per serial awaited Lean task; allocation cost recorded and charged, no manual counter reset; unchanged process and stage limits",
+  "order_policy": "Original orbit order followed by missing totient-order modules, then exact project owners; every duplicate checked for theorem metadata compatibility and every selected proof kernel replayed.",
+  "original_receipt_sha256": "87c4a5632f251af58b868d50c46e9dc4a3142e0a9a52962002fa506c1588ed68",
+  "steps": [
+    {
+      "stage": "final-certificate-replay-mathlib-pin",
+      "exit": 0,
+      "wall_seconds": 0.147,
+      "job_cpu_seconds": 0.0625,
+      "peak_job_commit_bytes": 4874240,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-mathlib-clean",
+      "exit": 0,
+      "wall_seconds": 1.07,
+      "job_cpu_seconds": 0.984375,
+      "peak_job_commit_bytes": 9469952,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-plausible",
+      "exit": 0,
+      "wall_seconds": 0.128,
+      "job_cpu_seconds": 0.046875,
+      "peak_job_commit_bytes": 4874240,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-plausible",
+      "exit": 0,
+      "wall_seconds": 0.132,
+      "job_cpu_seconds": 0.046875,
+      "peak_job_commit_bytes": 6627328,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-LeanSearchClient",
+      "exit": 0,
+      "wall_seconds": 0.138,
+      "job_cpu_seconds": 0.0625,
+      "peak_job_commit_bytes": 4845568,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-LeanSearchClient",
+      "exit": 0,
+      "wall_seconds": 0.089,
+      "job_cpu_seconds": 0.078125,
+      "peak_job_commit_bytes": 6701056,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-importGraph",
+      "exit": 0,
+      "wall_seconds": 0.126,
+      "job_cpu_seconds": 0.0625,
+      "peak_job_commit_bytes": 4849664,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-importGraph",
+      "exit": 0,
+      "wall_seconds": 0.148,
+      "job_cpu_seconds": 0.09375,
+      "peak_job_commit_bytes": 6656000,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-proofwidgets",
+      "exit": 0,
+      "wall_seconds": 0.309,
+      "job_cpu_seconds": 0.046875,
+      "peak_job_commit_bytes": 4837376,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-proofwidgets",
+      "exit": 0,
+      "wall_seconds": 0.157,
+      "job_cpu_seconds": 0.09375,
+      "peak_job_commit_bytes": 6656000,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-aesop",
+      "exit": 0,
+      "wall_seconds": 0.131,
+      "job_cpu_seconds": 0.0625,
+      "peak_job_commit_bytes": 4825088,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-aesop",
+      "exit": 0,
+      "wall_seconds": 0.158,
+      "job_cpu_seconds": 0.09375,
+      "peak_job_commit_bytes": 6696960,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-Qq",
+      "exit": 0,
+      "wall_seconds": 0.13,
+      "job_cpu_seconds": 0.046875,
+      "peak_job_commit_bytes": 4837376,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-Qq",
+      "exit": 0,
+      "wall_seconds": 0.154,
+      "job_cpu_seconds": 0.046875,
+      "peak_job_commit_bytes": 6651904,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-batteries",
+      "exit": 0,
+      "wall_seconds": 0.138,
+      "job_cpu_seconds": 0.0625,
+      "peak_job_commit_bytes": 4845568,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-batteries",
+      "exit": 0,
+      "wall_seconds": 0.172,
+      "job_cpu_seconds": 0.09375,
+      "peak_job_commit_bytes": 6696960,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-pin-Cli",
+      "exit": 0,
+      "wall_seconds": 0.126,
+      "job_cpu_seconds": 0.078125,
+      "peak_job_commit_bytes": 4841472,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-clean-Cli",
+      "exit": 0,
+      "wall_seconds": 0.16,
+      "job_cpu_seconds": 0.078125,
+      "peak_job_commit_bytes": 6627328,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-compile",
+      "exit": 0,
+      "wall_seconds": 5.045,
+      "job_cpu_seconds": 4.9375,
+      "peak_job_commit_bytes": 603607040,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-object",
+      "exit": 0,
+      "wall_seconds": 0.642,
+      "job_cpu_seconds": 0.5625,
+      "peak_job_commit_bytes": 58535936,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-link",
+      "exit": 0,
+      "wall_seconds": 4.004,
+      "job_cpu_seconds": 3.796875,
+      "peak_job_commit_bytes": 313298944,
+      "reason": null
+    },
+    {
+      "stage": "final-certificate-replay-native",
+      "exit": 0,
+      "wall_seconds": 32.156,
+      "job_cpu_seconds": 31.125,
+      "peak_job_commit_bytes": 817483776,
+      "reason": null
+    }
+  ]
+}

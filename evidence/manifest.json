@@ -1,0 +1,1288 @@
+{
+  "status": "PASS_DOSSIER_INVENTORY",
+  "accepted_unique_theorem_count": 125,
+  "source_inventory_original_sha256": "4cd36ca50faee4daf4864460440ebdac1dc2d02e4c9b1ee2b2eee23ad766abe1",
+  "accepted_modules": [
+    {
+      "module": "Clamp",
+      "receipt": "clamp-proof.receipt.json",
+      "status": "PASS_CLAMP_LEMMAS",
+      "expected_count": 4,
+      "theorems": [
+        "sum_clamp_add",
+        "sum_clamp",
+        "mul_range_sum",
+        "rect_formula"
+      ],
+      "axiom_commands": [
+        "sum_clamp_add",
+        "sum_clamp",
+        "mul_range_sum",
+        "rect_formula"
+      ],
+      "source": "Proofs/Clamp.lean",
+      "source_sha256": "3c9961b560a2cb1eefc83c3628cbf86fed223c591b1c4dafcdb5acb7cc76a919",
+      "source_receipt_match": true,
+      "artifact": "Verification/Clamp.olean",
+      "artifact_sha256": "aff42676711ae1c8e727ae5b9fd002fea28a91f1958082a71e52c825fba5a8a0",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "f39bb5dbd652985d72c84caaeb2b3cf6cae0ef596b61db5736f3fb306a65c612",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "Clamp.olean"
+    },
+    {
+      "module": "ReducedTables",
+      "receipt": "reduced-tables.receipt.json",
+      "status": "PASS_REDUCED_TABLES",
+      "expected_count": 5,
+      "theorems": [
+        "table3",
+        "table7",
+        "table9",
+        "table11",
+        "table13"
+      ],
+      "axiom_commands": [
+        "table3",
+        "table7",
+        "table9",
+        "table11",
+        "table13"
+      ],
+      "source": "Proofs/ReducedTables.lean",
+      "source_sha256": "f9624419ee49b3eb0aa8d3dd2fbb2d5bf04d104510aa6ec92dd6cbbfc95e2a5a",
+      "source_receipt_match": true,
+      "artifact": "Verification/ReducedTables.olean",
+      "artifact_sha256": "a7e7297846001b840f0b66aa4f60cd60e2a67bae28b4e7f7fc4de1fa0587f12a",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "ee4933d0bc4736ad4dba354c02dbc438b95bebbcdcabce24ee391e67beb44b17",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "ReducedTables.olean"
+    },
+    {
+      "module": "PrimePowerLiftV2",
+      "receipt": "prime-power-lift-v2.receipt.json",
+      "status": "PASS_PRIME_POWER_LIFT",
+      "expected_count": 7,
+      "theorems": [
+        "square_identity",
+        "fifth_identity",
+        "lift_two",
+        "lift_five",
+        "iterate_two",
+        "iterate_five",
+        "exact_dvd_iff"
+      ],
+      "axiom_commands": [
+        "square_identity",
+        "fifth_identity",
+        "lift_two",
+        "lift_five",
+        "iterate_two",
+        "iterate_five",
+        "exact_dvd_iff"
+      ],
+      "source": "Proofs/PrimePowerLiftV2.lean",
+      "source_sha256": "9378d6eb8f80143f1be26dc45ca230fec7304294dfd3807ab5eb5320199b89a6",
+      "source_receipt_match": true,
+      "artifact": "Verification/PrimePowerLiftV2.olean",
+      "artifact_sha256": "c264b53d7e26fd005eedf0001afbe6576dfbe6827d2369185c74089f57b99746",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "ccc2040a05b8804609d0e5ead2a5e9b625a5e32f52249ef7385e85b2d94fc062",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "PrimePowerLiftV2.olean"
+    },
+    {
+      "module": "PrimePowerPeriodsV3",
+      "receipt": "prime-power-periods-v3.receipt.json",
+      "status": "PASS_PRIME_POWER_PERIODS",
+      "expected_count": 9,
+      "theorems": [
+        "power_expansion",
+        "exact_base_period",
+        "first_period",
+        "coprime_two_of_mod",
+        "coprime_five_of_mod",
+        "period_of_exact",
+        "period_two",
+        "period_five",
+        "combine_periods"
+      ],
+      "axiom_commands": [
+        "power_expansion",
+        "exact_base_period",
+        "first_period",
+        "coprime_two_of_mod",
+        "coprime_five_of_mod",
+        "period_of_exact",
+        "period_two",
+        "period_five",
+        "combine_periods"
+      ],
+      "source": "Proofs/PrimePowerPeriodsV3.lean",
+      "source_sha256": "d1e2c61b028c0dec2bb87c438bb53cdd42af35140c1d9f52ee3f5e76fd3464e1",
+      "source_receipt_match": true,
+      "artifact": "Verification/PrimePowerPeriodsV3.olean",
+      "artifact_sha256": "886d321bd557ac008b73f23bb1447c1bf7a5d8f1a5ea878a2b2b5fae0e175b72",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "d0083388a84ae550d9d8388891b9c478d750e0f2a50994433a354e508a606c94",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "PrimePowerPeriodsV3.olean"
+    },
+    {
+      "module": "SpecificPeriodsV2",
+      "receipt": "specific-v2-periods-v2.receipt.json",
+      "status": "PASS_SPECIFIC_PERIODS",
+      "expected_count": 13,
+      "theorems": [
+        "dvd_sub_one_iff_mod_one",
+        "period_mod_seed",
+        "seed_order",
+        "order_2_3",
+        "order_2_7",
+        "order_2_9",
+        "order_2_11",
+        "order_2_13",
+        "order_5_3",
+        "order_5_7",
+        "order_5_9",
+        "order_5_11",
+        "order_5_13"
+      ],
+      "axiom_commands": [
+        "dvd_sub_one_iff_mod_one",
+        "period_mod_seed",
+        "seed_order",
+        "order_2_3",
+        "order_2_7",
+        "order_2_9",
+        "order_2_11",
+        "order_2_13",
+        "order_5_3",
+        "order_5_7",
+        "order_5_9",
+        "order_5_11",
+        "order_5_13"
+      ],
+      "source": "Proofs/SpecificPeriodsV2.lean",
+      "source_sha256": "85bd1bdad35eccb1c755d7425367b97b21c8bca4b0a70f1cacbc11ad11c0dd0f",
+      "source_receipt_match": true,
+      "artifact": "Verification/SpecificPeriodsV2.olean",
+      "artifact_sha256": "547c4c1f7cc8d89aa219ac871a268c266480119745302838c10efcad405108b3",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "9ec243a7020de7b5fb572d4f042465cb3c4f19a138b13d4604c730454cbbe7a0",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "SpecificPeriodsV2.olean"
+    },
+    {
+      "module": "ResidueStratum",
+      "receipt": "residue-stratum.receipt.json",
+      "status": "PASS_RESIDUE_STRATUM",
+      "expected_count": 6,
+      "theorems": [
+        "additive_stratum",
+        "residue_fixed_iff",
+        "odd_mod_two_period",
+        "two_five_coprime",
+        "two_five_combine",
+        "fixed_point_on_stratum"
+      ],
+      "axiom_commands": [
+        "additive_stratum",
+        "residue_fixed_iff",
+        "odd_mod_two_period",
+        "two_five_coprime",
+        "two_five_combine",
+        "fixed_point_on_stratum"
+      ],
+      "source": "Proofs/ResidueStratum.lean",
+      "source_sha256": "648245cda045a3f6789ac3cd043cd9ee9f6041cd620eb39feb46974f00353a9a",
+      "source_receipt_match": true,
+      "artifact": "Verification/ResidueStratum.olean",
+      "artifact_sha256": "1e1388b09508d19a1dfb8e0d8ddef8e52d4aa122bedbbd72586585cd3966058d",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "e26be67c14d5562b53aa9ff2b7d110034f2df212b2dd16ebbc0cee3a11db381a",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "ResidueStratum.olean"
+    },
+    {
+      "module": "StratumCoordinatesV2",
+      "receipt": "coords-v2.receipt.json",
+      "status": "PASS_STRATUM_COORDINATES",
+      "expected_count": 9,
+      "theorems": [
+        "stratum_coordinates",
+        "stratum_coordinate_unique",
+        "reduced_modulus_coordinates",
+        "divisor_power_coordinates",
+        "divisor_two",
+        "divisor_five",
+        "divisor_ten_power",
+        "two_five_coordinates_unique",
+        "divisor_ten_power_iff"
+      ],
+      "axiom_commands": [
+        "stratum_coordinates",
+        "stratum_coordinate_unique",
+        "reduced_modulus_coordinates",
+        "divisor_power_coordinates",
+        "divisor_two",
+        "divisor_five",
+        "divisor_ten_power",
+        "two_five_coordinates_unique",
+        "divisor_ten_power_iff"
+      ],
+      "source": "Proofs/StratumCoordinatesV2.lean",
+      "source_sha256": "e681b3d5b5263dd82317e3f320c12911e4a9f1292b03c538fdc58ea46f920c81",
+      "source_receipt_match": true,
+      "artifact": "Verification/StratumCoordinatesV2.olean",
+      "artifact_sha256": "795b828767299bf81ac9b1f1f459812f7f88146b9f5a6a9a9488e4f0a1acb66b",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "779a2093d0e00bf74921498fdc36f5704bd6ab88ddba84ab70036470f1a66800",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "StratumCoordinatesV2.olean"
+    },
+    {
+      "module": "ArithmeticWeights",
+      "receipt": "arithmetic-weights.receipt.json",
+      "status": "PASS_ARITHMETIC_WEIGHTS",
+      "expected_count": 4,
+      "theorems": [
+        "lcm_two_five",
+        "weight_times_period",
+        "weight_eq_quotient",
+        "weight_stable"
+      ],
+      "axiom_commands": [
+        "lcm_two_five",
+        "weight_times_period",
+        "weight_eq_quotient",
+        "weight_stable"
+      ],
+      "source": "Proofs/ArithmeticWeights.lean",
+      "source_sha256": "5d4cd180328faaff67a39a1d00b49c93f016b05fb0b68be77e90c2f4b1c60ec1",
+      "source_receipt_match": true,
+      "artifact": "Verification/ArithmeticWeights.olean",
+      "artifact_sha256": "3bbdd3d4e1208ed9c142b549b681ae94fd60e0c9b893be7233b00e16dc992976",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "e326507f3e700bfcfd33072e0181d33cc6568299490dc7e6c99f6af244bc6404",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "ArithmeticWeights.olean"
+    },
+    {
+      "module": "SpecificWeights",
+      "receipt": "specific-weights.receipt.json",
+      "status": "PASS_SPECIFIC_WEIGHTS",
+      "expected_count": 18,
+      "theorems": [
+        "binary_period_all",
+        "five_period_all",
+        "all_period_product",
+        "period_product_3",
+        "weight_grid_3",
+        "weight_table_3",
+        "period_product_7",
+        "weight_grid_7",
+        "weight_table_7",
+        "period_product_9",
+        "weight_grid_9",
+        "weight_table_9",
+        "period_product_11",
+        "weight_grid_11",
+        "weight_table_11",
+        "period_product_13",
+        "weight_grid_13",
+        "weight_table_13"
+      ],
+      "axiom_commands": [
+        "binary_period_all",
+        "five_period_all",
+        "all_period_product",
+        "period_product_3",
+        "weight_grid_3",
+        "weight_table_3",
+        "period_product_7",
+        "weight_grid_7",
+        "weight_table_7",
+        "period_product_9",
+        "weight_grid_9",
+        "weight_table_9",
+        "period_product_11",
+        "weight_grid_11",
+        "weight_table_11",
+        "period_product_13",
+        "weight_grid_13",
+        "weight_table_13"
+      ],
+      "source": "Proofs/SpecificWeights.lean",
+      "source_sha256": "cac77720a43206a1a6c7ecc34cb9fd16bcac17af98d0d14dcb92a673fa18825b",
+      "source_receipt_match": true,
+      "artifact": "Verification/SpecificWeights.olean",
+      "artifact_sha256": "ea2c17c666587520095e87c2095624a0e67650178ed94c664bd3418efd2ecb30",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "2d1fc242bf5cca579c0dcc35f235beafebe205c0e476617d178d7d0b7d6de891",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "SpecificWeights.olean"
+    },
+    {
+      "module": "StratumCardinalitySlice",
+      "receipt": "stratum-slice.receipt.json",
+      "status": "PASS_STRATUM_CARDINALITY_SLICE",
+      "expected_count": 1,
+      "theorems": [
+        "stratum_cardinality"
+      ],
+      "axiom_commands": [
+        "stratum_cardinality"
+      ],
+      "source": "Proofs/StratumCardinalitySlice.lean",
+      "source_sha256": "edd5fb2f628ef191f4f4f1a89598e5c96db583ad560b0897a38bb5ca1bd2673b",
+      "source_receipt_match": true,
+      "artifact": "stratum-slice/StratumCardinalitySlice.olean",
+      "artifact_sha256": "3fa2741b09b3d33c4be04107e658ba0f6df121dff0633444554b86cc054f6ae4",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "ac6804349938fbeda404adccbdc1e554020d9133b6dd92ca08fdc83822db4dc7",
+      "source_receipt_field": "proof_source_sha256",
+      "release_asset": "StratumCardinalitySlice.olean"
+    },
+    {
+      "module": "TaskUniformFiberSliceV2",
+      "receipt": "task-fiber-proof-v2.receipt.json",
+      "status": "PASS_TASK_UNIFORM_FIBER_SLICE_V2",
+      "expected_count": 3,
+      "theorems": [
+        "uniform_fibers_equiv",
+        "uniform_fibers_card",
+        "minimalPeriod_of_exact_divisibility"
+      ],
+      "axiom_commands": [
+        "uniform_fibers_equiv",
+        "uniform_fibers_card",
+        "minimalPeriod_of_exact_divisibility"
+      ],
+      "source": "Proofs/TaskUniformFiberSliceV2.lean",
+      "source_sha256": "8609b608bcb0dbbe8a896c146362efd42be31c26d58faa326c7415e7879b6d3b",
+      "source_receipt_match": true,
+      "artifact": "task-heartbeat/TaskUniformFiberSliceV2.olean",
+      "artifact_sha256": "770d542699a0f6ac0a8f4ae7bb25db60cb865058da7e1b2fc08468123be2b154",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "ff8e8ed8053db2a0737e4b469ed717950bbbbb7731334a65247b1accd8348ac8",
+      "source_receipt_field": "proof_source_sha256",
+      "release_asset": "TaskUniformFiberSliceV2.olean"
+    },
+    {
+      "module": "QuotientFiberSliceV2",
+      "receipt": "quotient-fiber-v2-v2.receipt.json",
+      "status": "PASS_QUOTIENT_FIBER_SLICE_V2",
+      "expected_count": 3,
+      "theorems": [
+        "quotient_fiber_card",
+        "orbit_quotient_fiber_card",
+        "uniform_orbit_quotient_card"
+      ],
+      "axiom_commands": [
+        "quotient_fiber_card",
+        "orbit_quotient_fiber_card",
+        "uniform_orbit_quotient_card"
+      ],
+      "source": "Proofs/QuotientFiberSliceV2.lean",
+      "source_sha256": "49523cc6cb55a4ad793ada5d97656612548f1a5316067826cf77c7d02e86a5aa",
+      "source_receipt_match": true,
+      "artifact": "task-heartbeat/QuotientFiberSliceV2.olean",
+      "artifact_sha256": "4076b99acebc41a7e49fceaa50a14296956ef4e7844733d135c6254d768664d9",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "fee7bdaa6e08a843925d4f20223472871e023542c9f5775e78522ace4f8abed4",
+      "source_receipt_field": "proof_source_sha256",
+      "release_asset": "QuotientFiberSliceV2.olean"
+    },
+    {
+      "module": "ZModUnitV3",
+      "receipt": "zmod-unit-v3.receipt.json",
+      "status": "PASS_ZMOD_UNIT_V3",
+      "expected_count": 5,
+      "theorems": [
+        "zmod_residue_fixed_iff",
+        "zmod_additive_order",
+        "zmod_unit_power_fixed_iff",
+        "zmod_unit_exact_period",
+        "zmod_unit_exact_orbit_card"
+      ],
+      "axiom_commands": [
+        "zmod_residue_fixed_iff",
+        "zmod_additive_order",
+        "zmod_unit_power_fixed_iff",
+        "zmod_unit_exact_period",
+        "zmod_unit_exact_orbit_card"
+      ],
+      "source": "Proofs/ZModUnitV3.lean",
+      "source_sha256": "b17f76ef95c5fc5fcda7a5638c31b59174b8e236a1dea2417a95099007bad0a3",
+      "source_receipt_match": true,
+      "artifact": "unit-replay/ZModUnitV3.olean",
+      "artifact_sha256": "aaeb50a5a1f8fa8a42b5dda5cbc7f71c933b27e7e88644dbdb28be9558f06b69",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "b3e3daae3d70d95a069f815e90611faea778fd45265bbf83a40eac2ea082cf99",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "ZModUnitV3.olean"
+    },
+    {
+      "module": "ZModStrataV2",
+      "receipt": "zmod-strata-v2.receipt.json",
+      "status": "PASS_ZMOD_STRATA_V2",
+      "expected_count": 6,
+      "theorems": [
+        "zmod_scalar_zero_iff",
+        "zmod_unit_order_invariant",
+        "zmod_orbit_order_invariant",
+        "zmod_order_dvd_modulus",
+        "zmod_order_partition",
+        "zmod_stratum_coordinate_card"
+      ],
+      "axiom_commands": [
+        "zmod_scalar_zero_iff",
+        "zmod_unit_order_invariant",
+        "zmod_orbit_order_invariant",
+        "zmod_order_dvd_modulus",
+        "zmod_order_partition",
+        "zmod_stratum_coordinate_card"
+      ],
+      "source": "Proofs/ZModStrataV2.lean",
+      "source_sha256": "38a514567a0bd407dda9fd360e327727ce928f086fa74564d2b5445f3883a049",
+      "source_receipt_match": true,
+      "artifact": "unit-replay/ZModStrataV2.olean",
+      "artifact_sha256": "8d70e404eb680396f9acc572743d07a11e33bbaea1ea279f64c688cb3864a957",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "d8c13aa3d77a7a18db12b7def2aa0541e263fdc82536327eb959afa8fdb10635",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "ZModStrataV2.olean"
+    },
+    {
+      "module": "ZModQuotientV2",
+      "receipt": "zmod-quotient-v2.receipt.json",
+      "status": "PASS_ZMOD_QUOTIENT_V2",
+      "expected_count": 8,
+      "theorems": [
+        "zmod_quotient_order_partition",
+        "zmod_stratum_quotient_fiber_card",
+        "zmod_stratum_quotient_card",
+        "zmod_stratum_orbit_card_3",
+        "zmod_stratum_orbit_card_7",
+        "zmod_stratum_orbit_card_9",
+        "zmod_stratum_orbit_card_11",
+        "zmod_stratum_orbit_card_13"
+      ],
+      "axiom_commands": [
+        "zmod_quotient_order_partition",
+        "zmod_stratum_quotient_fiber_card",
+        "zmod_stratum_quotient_card",
+        "zmod_stratum_orbit_card_3",
+        "zmod_stratum_orbit_card_7",
+        "zmod_stratum_orbit_card_9",
+        "zmod_stratum_orbit_card_11",
+        "zmod_stratum_orbit_card_13"
+      ],
+      "source": "Proofs/ZModQuotientV2.lean",
+      "source_sha256": "c77d5374d6437643026b84eb906bb6b7f9e7dc7367202d0ee42f7436d00e9a18",
+      "source_receipt_match": true,
+      "artifact": "unit-replay/ZModQuotientV2.olean",
+      "artifact_sha256": "6c6ac8c942106cf1799794b3de511c41f3f3aec06d30119fb274af348a8c4e25",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "332f26b186d4c095f4584e1f5e95a3c8454e7cadd327a1c398d3a516d21dd458",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "ZModQuotientV2.olean"
+    },
+    {
+      "module": "FinalCountV3",
+      "receipt": "final-count-v3.receipt.json",
+      "status": "PASS_FINAL_COUNT_V3",
+      "expected_count": 6,
+      "theorems": [
+        "zmod_stratum_totient",
+        "totient_two_five",
+        "zmod_quotient_weight",
+        "quotient_partition_card",
+        "quotient_sum_card",
+        "quotient_weight_sum"
+      ],
+      "axiom_commands": [
+        "zmod_stratum_totient",
+        "totient_two_five",
+        "zmod_quotient_weight",
+        "quotient_partition_card",
+        "quotient_sum_card",
+        "quotient_weight_sum"
+      ],
+      "source": "Proofs/FinalCountV3.lean",
+      "source_sha256": "3282b5406cfc6168ae692a40252f6d2af4b3cb456276b4de141720b2f613a150",
+      "source_receipt_match": true,
+      "artifact": "final-merge/FinalCountV3.olean",
+      "artifact_sha256": "8e6365a884fa35fe9182590c932975ce40100f853795dd96ed0ddced61895490",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "329546bf949a3d56e83c94fcb19aa4160c29d56e7c63bcca542d7fb161e23f3c",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "FinalCountV3.olean"
+    },
+    {
+      "module": "FinalRectV3",
+      "receipt": "final-rect-v3.receipt.json",
+      "status": "PASS_FINAL_RECT_V3",
+      "expected_count": 3,
+      "theorems": [
+        "int_sum_rect",
+        "weighted_rect",
+        "tenCoprime"
+      ],
+      "axiom_commands": [
+        "int_sum_rect",
+        "weighted_rect",
+        "tenCoprime"
+      ],
+      "source": "Proofs/FinalRectV3.lean",
+      "source_sha256": "5e9af1756bb004f6dcf81320174857626833c37bf503454d4a0fb3ae764a9c47",
+      "source_receipt_match": true,
+      "artifact": "final-merge/FinalRectV3.olean",
+      "artifact_sha256": "aa63c12326ba68cfaf1c5818f151dee3453aca130db2b29a4bf03a621bee3644",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "a8de1b081eaf266cc742ade8d866ceabf39f6fd8eb221700351e417f0ae1efb9",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "FinalRectV3.olean"
+    },
+    {
+      "module": "FinalQ3V3",
+      "receipt": "final-q3-v3.receipt.json",
+      "status": "PASS_FINAL_Q3_V3",
+      "expected_count": 3,
+      "theorems": [
+        "grid_table_cast_3",
+        "weight_cast_3_v3",
+        "orbit_count_3"
+      ],
+      "axiom_commands": [
+        "grid_table_cast_3",
+        "weight_cast_3_v3",
+        "orbit_count_3"
+      ],
+      "source": "Proofs/FinalQ3V3.lean",
+      "source_sha256": "a48181fff3260f09eb5308c0945081bf5ebf362e66b8c7bbedc9192461ec5298",
+      "source_receipt_match": true,
+      "artifact": "final-merge/FinalQ3V3.olean",
+      "artifact_sha256": "917325c537ea1604d0c29f5ca04e5f15b8365578d49c87c83c5e70205b897fd7",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "98b536538cb981429d0f35b30ad6dee3063bb40b11089e79b40f74fd9e23262f",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "FinalQ3V3.olean"
+    },
+    {
+      "module": "FinalRemainingV3",
+      "receipt": "final-remaining-v3.receipt.json",
+      "status": "PASS_FINAL_REMAINING_V3",
+      "expected_count": 12,
+      "theorems": [
+        "grid_table_cast_7",
+        "weight_cast_7_v3",
+        "orbit_count_7",
+        "grid_table_cast_9",
+        "weight_cast_9_v3",
+        "orbit_count_9",
+        "grid_table_cast_11",
+        "weight_cast_11_v3",
+        "orbit_count_11",
+        "grid_table_cast_13",
+        "weight_cast_13_v3",
+        "orbit_count_13"
+      ],
+      "axiom_commands": [
+        "grid_table_cast_7",
+        "weight_cast_7_v3",
+        "orbit_count_7",
+        "grid_table_cast_9",
+        "weight_cast_9_v3",
+        "orbit_count_9",
+        "grid_table_cast_11",
+        "weight_cast_11_v3",
+        "orbit_count_11",
+        "grid_table_cast_13",
+        "weight_cast_13_v3",
+        "orbit_count_13"
+      ],
+      "source": "Proofs/FinalRemainingV3.lean",
+      "source_sha256": "3fee795737dd41ba13dc6ac9d4a070bb06744d870ad54acd133caba97c950bd8",
+      "source_receipt_match": true,
+      "artifact": "final-merge/FinalRemainingV3.olean",
+      "artifact_sha256": "f0cd2f7015021a7b94d72d6aa5cae0b8ece1e3cd71de14280947a27a64c916f5",
+      "artifact_receipt_match": true,
+      "receipt_sha256": "ccba482d3d72f318cb1a7bc258147efc0f0cc69a3d4c431085dac7773125c9a5",
+      "source_receipt_field": "source_sha256",
+      "release_asset": "FinalRemainingV3.olean"
+    }
+  ],
+  "release_assets": [
+    {
+      "original_relative_path": "Verification/ArithmeticWeights.olean",
+      "release_asset": "ArithmeticWeights.olean",
+      "sha256": "3bbdd3d4e1208ed9c142b549b681ae94fd60e0c9b893be7233b00e16dc992976",
+      "bytes": 29880
+    },
+    {
+      "original_relative_path": "Verification/ArithmeticWeights.olean.private",
+      "release_asset": "ArithmeticWeights.olean.private",
+      "sha256": "eb08d6a667e22d728136abf600e66dcd301d1cbf6c649cd42060a8fc098e5b14",
+      "bytes": 900712
+    },
+    {
+      "original_relative_path": "Verification/ArithmeticWeights.olean.server",
+      "release_asset": "ArithmeticWeights.olean.server",
+      "sha256": "defb425a82765d3407358114425d9a77b8dce4feb3e1838df43b6d6d08c5c009",
+      "bytes": 2952
+    },
+    {
+      "original_relative_path": "Verification/Clamp.olean",
+      "release_asset": "Clamp.olean",
+      "sha256": "aff42676711ae1c8e727ae5b9fd002fea28a91f1958082a71e52c825fba5a8a0",
+      "bytes": 19416
+    },
+    {
+      "original_relative_path": "Verification/Clamp.olean.private",
+      "release_asset": "Clamp.olean.private",
+      "sha256": "78f9254eeb8f8c16f618b5ad92ebd840180518f7795931430cd4e5af9abfc3ed",
+      "bytes": 104720
+    },
+    {
+      "original_relative_path": "Verification/Clamp.olean.server",
+      "release_asset": "Clamp.olean.server",
+      "sha256": "7f7c6903c999fdfbb1c43e7bf0171fa3d6286e98e873c91cf97173000119f271",
+      "bytes": 1568
+    },
+    {
+      "original_relative_path": "Verification/PrimePowerLiftV2.olean",
+      "release_asset": "PrimePowerLiftV2.olean",
+      "sha256": "c264b53d7e26fd005eedf0001afbe6576dfbe6827d2369185c74089f57b99746",
+      "bytes": 17400
+    },
+    {
+      "original_relative_path": "Verification/PrimePowerLiftV2.olean.private",
+      "release_asset": "PrimePowerLiftV2.olean.private",
+      "sha256": "9f5c7d2ef6e5a4768a55c769325456d0ef88dfb776908cddb7a9f55b2256d16c",
+      "bytes": 166720
+    },
+    {
+      "original_relative_path": "Verification/PrimePowerLiftV2.olean.server",
+      "release_asset": "PrimePowerLiftV2.olean.server",
+      "sha256": "71c314cddb52e2b9486f72c722ac9b586128daccd9bfd637fbcddf031de95c1b",
+      "bytes": 2224
+    },
+    {
+      "original_relative_path": "Verification/PrimePowerPeriodsV3.olean",
+      "release_asset": "PrimePowerPeriodsV3.olean",
+      "sha256": "886d321bd557ac008b73f23bb1447c1bf7a5d8f1a5ea878a2b2b5fae0e175b72",
+      "bytes": 22608
+    },
+    {
+      "original_relative_path": "Verification/PrimePowerPeriodsV3.olean.private",
+      "release_asset": "PrimePowerPeriodsV3.olean.private",
+      "sha256": "534c97fcd1517b77092d3315afe8ae3c752d5b6188284be6becaae7c482de12f",
+      "bytes": 294280
+    },
+    {
+      "original_relative_path": "Verification/PrimePowerPeriodsV3.olean.server",
+      "release_asset": "PrimePowerPeriodsV3.olean.server",
+      "sha256": "f3c574729d32559054498d8543280ffb9acf339df466329188709929b7ba9eb1",
+      "bytes": 2448
+    },
+    {
+      "original_relative_path": "Verification/ReducedTables.olean",
+      "release_asset": "ReducedTables.olean",
+      "sha256": "a7e7297846001b840f0b66aa4f60cd60e2a67bae28b4e7f7fc4de1fa0587f12a",
+      "bytes": 21968
+    },
+    {
+      "original_relative_path": "Verification/ReducedTables.olean.private",
+      "release_asset": "ReducedTables.olean.private",
+      "sha256": "e77e5c30dc542df072cf44bcdd33741098595b75560322659487a892d6292713",
+      "bytes": 451040
+    },
+    {
+      "original_relative_path": "Verification/ReducedTables.olean.server",
+      "release_asset": "ReducedTables.olean.server",
+      "sha256": "f65157c86056916ca94f4ad11ada59279d4adf1bccd4cdaf94569cc8ac1a4c93",
+      "bytes": 2720
+    },
+    {
+      "original_relative_path": "Verification/ResidueStratum.olean",
+      "release_asset": "ResidueStratum.olean",
+      "sha256": "1e1388b09508d19a1dfb8e0d8ddef8e52d4aa122bedbbd72586585cd3966058d",
+      "bytes": 18392
+    },
+    {
+      "original_relative_path": "Verification/ResidueStratum.olean.private",
+      "release_asset": "ResidueStratum.olean.private",
+      "sha256": "3e12582f226b7cd73f1c7e0176189af2b0c1352a6efc1e172cfce6a077f644d6",
+      "bytes": 99224
+    },
+    {
+      "original_relative_path": "Verification/ResidueStratum.olean.server",
+      "release_asset": "ResidueStratum.olean.server",
+      "sha256": "ab6bcf28bad6f4ad6767aa28ca5b049ab5ca507863c5f37b56e540ead6fb9c42",
+      "bytes": 1752
+    },
+    {
+      "original_relative_path": "Verification/SpecificPeriodsV2.olean",
+      "release_asset": "SpecificPeriodsV2.olean",
+      "sha256": "547c4c1f7cc8d89aa219ac871a268c266480119745302838c10efcad405108b3",
+      "bytes": 25168
+    },
+    {
+      "original_relative_path": "Verification/SpecificPeriodsV2.olean.private",
+      "release_asset": "SpecificPeriodsV2.olean.private",
+      "sha256": "abb95f473e868eb2dede9dcebc813d7cd865aa4f54c389cf7df916c42402897f",
+      "bytes": 152352
+    },
+    {
+      "original_relative_path": "Verification/SpecificPeriodsV2.olean.server",
+      "release_asset": "SpecificPeriodsV2.olean.server",
+      "sha256": "fa4cc4f4c764e96906ef92908cefb68fb7f07efcf0d3294682b9516960bd9968",
+      "bytes": 3376
+    },
+    {
+      "original_relative_path": "Verification/SpecificWeights.olean",
+      "release_asset": "SpecificWeights.olean",
+      "sha256": "ea2c17c666587520095e87c2095624a0e67650178ed94c664bd3418efd2ecb30",
+      "bytes": 39960
+    },
+    {
+      "original_relative_path": "Verification/SpecificWeights.olean.private",
+      "release_asset": "SpecificWeights.olean.private",
+      "sha256": "8883a3c12c9a5fd2f07734f978741fae3e956381e7bb4d5a5f3fd4e09b3e59f7",
+      "bytes": 156456
+    },
+    {
+      "original_relative_path": "Verification/SpecificWeights.olean.server",
+      "release_asset": "SpecificWeights.olean.server",
+      "sha256": "7ea42c2475d969fad70bee9cfa741f841641962044ae1dad05de58a8cb3c0f16",
+      "bytes": 4552
+    },
+    {
+      "original_relative_path": "Verification/StratumCoordinatesV2.olean",
+      "release_asset": "StratumCoordinatesV2.olean",
+      "sha256": "795b828767299bf81ac9b1f1f459812f7f88146b9f5a6a9a9488e4f0a1acb66b",
+      "bytes": 18648
+    },
+    {
+      "original_relative_path": "Verification/StratumCoordinatesV2.olean.private",
+      "release_asset": "StratumCoordinatesV2.olean.private",
+      "sha256": "7722411f653047bd229af7db183c38e66e28027860ace697589ebde29f6b58ea",
+      "bytes": 204848
+    },
+    {
+      "original_relative_path": "Verification/StratumCoordinatesV2.olean.server",
+      "release_asset": "StratumCoordinatesV2.olean.server",
+      "sha256": "e2e41e0dcdb11bc9b655e435ea9ea96c2ddbeaa90bbd76af97d19957d83ed155",
+      "bytes": 2448
+    },
+    {
+      "original_relative_path": "final-certificate-replay/CheckedCyclotomicCertificates.olean",
+      "release_asset": "CheckedCyclotomicCertificates.olean",
+      "sha256": "b481dead7f3ec07c1f104f9c4b394220dad5f25881ea8dbfb72337573c247f29",
+      "bytes": 18215088
+    },
+    {
+      "original_relative_path": "final-certificate-replay/order.txt",
+      "release_asset": "order.txt",
+      "sha256": "00792cc4194a593c5d7e242d5bda77aca19e6f72999bad41cdfa04e3a660eefb",
+      "bytes": 37155
+    },
+    {
+      "original_relative_path": "final-certificate-replay/owners.tsv",
+      "release_asset": "owners.tsv",
+      "sha256": "d6d4d7eea7ac331b36a7c6a63576009247efd6dbadfd5c426d22907e1f861206",
+      "bytes": 11913987
+    },
+    {
+      "original_relative_path": "final-merge/CheckedFinalSlice.olean",
+      "release_asset": "CheckedFinalSlice.olean",
+      "sha256": "8d535bae27cad229e1214f3950ae134b511395aa28b61d93fc6bbca1f316f382",
+      "bytes": 17935880
+    },
+    {
+      "original_relative_path": "final-merge/FinalCountV3.olean",
+      "release_asset": "FinalCountV3.olean",
+      "sha256": "8e6365a884fa35fe9182590c932975ce40100f853795dd96ed0ddced61895490",
+      "bytes": 110384
+    },
+    {
+      "original_relative_path": "final-merge/FinalQ3V3.olean",
+      "release_asset": "FinalQ3V3.olean",
+      "sha256": "917325c537ea1604d0c29f5ca04e5f15b8365578d49c87c83c5e70205b897fd7",
+      "bytes": 118992
+    },
+    {
+      "original_relative_path": "final-merge/FinalRectV3.olean",
+      "release_asset": "FinalRectV3.olean",
+      "sha256": "aa63c12326ba68cfaf1c5818f151dee3453aca130db2b29a4bf03a621bee3644",
+      "bytes": 36544
+    },
+    {
+      "original_relative_path": "final-merge/FinalRemainingV3.olean",
+      "release_asset": "FinalRemainingV3.olean",
+      "sha256": "f0cd2f7015021a7b94d72d6aa5cae0b8ece1e3cd71de14280947a27a64c916f5",
+      "bytes": 275328
+    },
+    {
+      "original_relative_path": "residue-replay/CheckedResidueSlice.olean",
+      "release_asset": "CheckedResidueSlice.olean",
+      "sha256": "9ae47ffc838329368999f0ee7cb487806c35a30cbcbde4ab536ea6dc0d319756",
+      "bytes": 11723888
+    },
+    {
+      "original_relative_path": "stratum-slice/CheckedTotientSlice.olean",
+      "release_asset": "CheckedTotientSlice.olean",
+      "sha256": "68995877416d59ffa16c396dc2cbddd326db17eeca36b6de88bd381c7e9e855b",
+      "bytes": 6437136
+    },
+    {
+      "original_relative_path": "stratum-slice/StratumCardinalitySlice.olean",
+      "release_asset": "StratumCardinalitySlice.olean",
+      "sha256": "3fa2741b09b3d33c4be04107e658ba0f6df121dff0633444554b86cc054f6ae4",
+      "bytes": 28280
+    },
+    {
+      "original_relative_path": "task-heartbeat/CheckedTaskFiberSlice.olean",
+      "release_asset": "CheckedTaskFiberSlice.olean",
+      "sha256": "f6ad0a8df8ac3a785cca65792f93b824de29854cc574ce5942b004327ccf5c4a",
+      "bytes": 11266368
+    },
+    {
+      "original_relative_path": "task-heartbeat/QuotientFiberSliceV2.olean",
+      "release_asset": "QuotientFiberSliceV2.olean",
+      "sha256": "4076b99acebc41a7e49fceaa50a14296956ef4e7844733d135c6254d768664d9",
+      "bytes": 21256
+    },
+    {
+      "original_relative_path": "task-heartbeat/TaskUniformFiberSliceV2.olean",
+      "release_asset": "TaskUniformFiberSliceV2.olean",
+      "sha256": "770d542699a0f6ac0a8f4ae7bb25db60cb865058da7e1b2fc08468123be2b154",
+      "bytes": 22992
+    },
+    {
+      "original_relative_path": "unit-replay/CheckedUnitSlice.olean",
+      "release_asset": "CheckedUnitSlice.olean",
+      "sha256": "24439802f75e7eda14ce20089ee889f9f951cc6d6c6bb5f37fb04d5da8b994b8",
+      "bytes": 11868032
+    },
+    {
+      "original_relative_path": "unit-replay/ZModQuotientV2.olean",
+      "release_asset": "ZModQuotientV2.olean",
+      "sha256": "6c6ac8c942106cf1799794b3de511c41f3f3aec06d30119fb274af348a8c4e25",
+      "bytes": 83304
+    },
+    {
+      "original_relative_path": "unit-replay/ZModStrataV2.olean",
+      "release_asset": "ZModStrataV2.olean",
+      "sha256": "8d70e404eb680396f9acc572743d07a11e33bbaea1ea279f64c688cb3864a957",
+      "bytes": 110832
+    },
+    {
+      "original_relative_path": "unit-replay/ZModUnitV3.olean",
+      "release_asset": "ZModUnitV3.olean",
+      "sha256": "aaeb50a5a1f8fa8a42b5dda5cbc7f71c933b27e7e88644dbdb28be9558f06b69",
+      "bytes": 75024
+    }
+  ],
+  "historical_receipts": [
+    {
+      "path": "arithmetic-weights.receipt.json",
+      "status": "PASS_ARITHMETIC_WEIGHTS",
+      "sha256": "e326507f3e700bfcfd33072e0181d33cc6568299490dc7e6c99f6af244bc6404"
+    },
+    {
+      "path": "artifact-diagnostic.receipt.json",
+      "status": "STOPPED",
+      "sha256": "29f3f1cf4c104db8cb47e0fecb21691f5aa3ac8b823788426c207304ebca7c87"
+    },
+    {
+      "path": "clamp-proof.receipt.json",
+      "status": "PASS_CLAMP_LEMMAS",
+      "sha256": "f39bb5dbd652985d72c84caaeb2b3cf6cae0ef596b61db5736f3fb306a65c612"
+    },
+    {
+      "path": "closure-inventory.receipt.json",
+      "status": "PASS_CANDIDATE_GRAPH_INVENTORY_ONLY",
+      "sha256": "cbb780c6ef973e15e4cdeefd06ef1996bff916c76689e489d89128d0bee20073"
+    },
+    {
+      "path": "coords-coordinates.receipt.json",
+      "status": "STOPPED",
+      "sha256": "2ab93423e7379b47f82dc89494b41d92c2342ab921254d9b53e07fb69e8a001a"
+    },
+    {
+      "path": "coords-v2.receipt.json",
+      "status": "PASS_STRATUM_COORDINATES",
+      "sha256": "779a2093d0e00bf74921498fdc36f5704bd6ab88ddba84ab70036470f1a66800"
+    },
+    {
+      "path": "declaration-index-multi.receipt.json",
+      "status": "PASS_DECLARATION_OWNER_MULTIMAP",
+      "sha256": "a9e99883d35cd0b9ec3aa05039ecfb59762147d500c2138841689de25dae00e2"
+    },
+    {
+      "path": "declaration-index-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "4f0705b8b5189d3ccb9f1a885a2feb818e4a2a9e160b7949959a75e7c23ea778"
+    },
+    {
+      "path": "declaration-index.receipt.json",
+      "status": "STOPPED",
+      "sha256": "24809605df86bf96ac594a2c91e9610718fee6e712cac7960e169f8e54275040"
+    },
+    {
+      "path": "declaration-prototype-v2.receipt.json",
+      "status": "PASS_DECLARATION_REPLAY_PROTOTYPE",
+      "sha256": "dd50197a8ddfd2223f2958dddc048c99cd2bb2e9c83b737814e012f11f2c0b31"
+    },
+    {
+      "path": "declaration-prototype.receipt.json",
+      "status": "STOPPED",
+      "sha256": "e4cf24952ecab843ad570c243539b609e7ca649180e5419afac7316cd3b7e8a2"
+    },
+    {
+      "path": "direct-bootstrap.receipt.json",
+      "status": "PASS_DIRECT_CACHE_BOOTSTRAP",
+      "sha256": "ea1562c9c824867c4ac936f446e3eff9c8b784f34bbd1a10f28a8a52a27d8008"
+    },
+    {
+      "path": "direct-fiber-slice.receipt.json",
+      "status": "STOPPED",
+      "sha256": "dfd492b3b56d8b309ae33c8885e729f93897468de1421cffd3f61608392d9ffc"
+    },
+    {
+      "path": "direct-table-cache-retry.receipt.json",
+      "status": "STOPPED",
+      "sha256": "bf04cbdea9e07d3df09d7cf4e44d9be24d5dd21ccb563c2603baa83f097f57cb"
+    },
+    {
+      "path": "direct-table-cache.receipt.json",
+      "status": "STOPPED",
+      "sha256": "f6fd00bd5f359b334946790ba875ce3826fbe7177c4298d518ef476d526d348e"
+    },
+    {
+      "path": "download-stopped.receipt.json",
+      "status": "STOPPED",
+      "sha256": "3745936b78afbe9d8573d8bcec125caefa2158c114d0ced241e95d26bb1cf1e5"
+    },
+    {
+      "path": "exact-replay-v2.receipt.json",
+      "status": "PASS_EXACT_NATIVE_TARGET_REPLAYS",
+      "sha256": "3d55c7f161ce07df1a7189fb8e9b2a7b7542f8b5f319e02562a0224ffd615b63"
+    },
+    {
+      "path": "exact-replay.receipt.json",
+      "status": "STOPPED",
+      "sha256": "7b0e2e3300c504d41e0799d9571729b63f9c96823304358977cdf8be79d464bc"
+    },
+    {
+      "path": "fiber-slice.receipt.json",
+      "status": "STOPPED",
+      "sha256": "794c42a9f3bfe3bf6224da3be7ccedd938fe610a41532bceadaabd940bf8639e"
+    },
+    {
+      "path": "final-certificate-replay.receipt.json",
+      "status": "PASS_FINAL_CERTIFICATE_REPLAY",
+      "sha256": "87c4a5632f251af58b868d50c46e9dc4a3142e0a9a52962002fa506c1588ed68"
+    },
+    {
+      "path": "final-certificates-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "12b8eb1bc66dd440967ae5d689ec38472c06f673eb5610641c16b779bd766d6c"
+    },
+    {
+      "path": "final-certificates-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "66f4321a900e73bb36ba87ebf2d178a8a35cc46785dbc4a11ce69211d2a040fc"
+    },
+    {
+      "path": "final-count-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "bce69e9297c9080a5d4db15974567a5427deae687484d0067a2b4719cdcb0a8f"
+    },
+    {
+      "path": "final-count-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "a9304138b18438a0399387f42f8312c33aad40c03be6f750b54251320a48a5b2"
+    },
+    {
+      "path": "final-count-v3.receipt.json",
+      "status": "PASS_FINAL_COUNT_V3",
+      "sha256": "329546bf949a3d56e83c94fcb19aa4160c29d56e7c63bcca542d7fb161e23f3c"
+    },
+    {
+      "path": "final-merge.receipt.json",
+      "status": "PASS_FINAL_MERGED_SLICE",
+      "sha256": "1400f1c8a8b6449326693811c82a0de9c19e7500f2115e9053ee7c9a962462cf"
+    },
+    {
+      "path": "final-q3-v3.receipt.json",
+      "status": "PASS_FINAL_Q3_V3",
+      "sha256": "98b536538cb981429d0f35b30ad6dee3063bb40b11089e79b40f74fd9e23262f"
+    },
+    {
+      "path": "final-rect-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "5c4dc7f787a328ced1df0cff4004216276ddc2f7dc0f4721ae1737d5508b18f5"
+    },
+    {
+      "path": "final-rect-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "7f10c6fa308a33ad294f4176830739d6cebf757d5049ad2420e290c8f0c250a6"
+    },
+    {
+      "path": "final-rect-v3.receipt.json",
+      "status": "PASS_FINAL_RECT_V3",
+      "sha256": "a8de1b081eaf266cc742ade8d866ceabf39f6fd8eb221700351e417f0ae1efb9"
+    },
+    {
+      "path": "final-remaining-v3.receipt.json",
+      "status": "PASS_FINAL_REMAINING_V3",
+      "sha256": "ccba482d3d72f318cb1a7bc258147efc0f0cc69a3d4c431085dac7773125c9a5"
+    },
+    {
+      "path": "heartbeat-controls-v2.receipt.json",
+      "status": "PASS_HEARTBEAT_CONTROLS",
+      "sha256": "73bc100f66f5f353633a0d0322124aced08c0f7428c23af89b37a30181fedbe6"
+    },
+    {
+      "path": "heartbeat-controls.receipt.json",
+      "status": "STOPPED",
+      "sha256": "23cf562770a6212c4a30e185d6522be6fe23b83c47a91a107d845ada11bee972"
+    },
+    {
+      "path": "heartbeat-instrumented.receipt.json",
+      "status": "STOPPED",
+      "sha256": "5515156ed3659933a45e0c64f8ac22271732a04d6c8defde7e5fe73fef7497d0"
+    },
+    {
+      "path": "import-order.receipt.json",
+      "status": "PASS_PRIVATE_IMPORT_ORDER_INVENTORY",
+      "sha256": "1276218546d4045f4727ae5798d30ada3e6574300c0537eab6f1f0a25b856a77"
+    },
+    {
+      "path": "installation.receipt.json",
+      "status": "STOPPED",
+      "sha256": "3745936b78afbe9d8573d8bcec125caefa2158c114d0ced241e95d26bb1cf1e5"
+    },
+    {
+      "path": "loader-diagnostic-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "3e2ffcf4242d8b8bdf616bf880539c23783de0652891e574e9bea7b3f9ccada8"
+    },
+    {
+      "path": "loader-diagnostic.receipt.json",
+      "status": "STOPPED",
+      "sha256": "f30614cfbd0fe2bad7ac0d83c32b118a0e22327e5199ed332e324783c0aff1a1"
+    },
+    {
+      "path": "mathlib-cache.receipt.json",
+      "status": "STOPPED",
+      "sha256": "f7f07551f46f887244c3d73a5468192b68b61dd5a9d7b966c0fc502fc91534d7"
+    },
+    {
+      "path": "mathlib-source.receipt.json",
+      "status": "PASS_MATHLIB_SOURCE_ONLY",
+      "sha256": "9ae3c226492ec016e68e0397b184333b67bba41fce3f8ed82993763e8f620825"
+    },
+    {
+      "path": "orbit-cache-audit.receipt.json",
+      "status": "PASS_RESTRICTED_KEY_AUDIT",
+      "sha256": "912e2f1837924fba2e2956bad372d85ef2a0b8d9e2b3f3d0fadf3ea626d12589"
+    },
+    {
+      "path": "orbit-cache-retrieval.receipt.json",
+      "status": "PASS_ORBIT_CACHE",
+      "sha256": "45d79589255477b589a1dcd0294a08a5fe02e86cc0fe107236567a45059020bb"
+    },
+    {
+      "path": "orbit-slice.receipt.json",
+      "status": "STOPPED",
+      "sha256": "5efb3d61bdff7393a758d7e6e3ef0b6eb87012c5ea165a2ac9a833dd7531cd2e"
+    },
+    {
+      "path": "prime-power-lift-v2.receipt.json",
+      "status": "PASS_PRIME_POWER_LIFT",
+      "sha256": "ccc2040a05b8804609d0e5ead2a5e9b625a5e32f52249ef7385e85b2d94fc062"
+    },
+    {
+      "path": "prime-power-lift.receipt.json",
+      "status": "STOPPED",
+      "sha256": "c3742ff92b46e614fbf421f743f9c82d7c771cf22db24c9761853811f03814a3"
+    },
+    {
+      "path": "prime-power-periods-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "cbfa8f0ec4831b29c73634a164c1fc15ea414cdb46e61cb4532e55977b2c3aad"
+    },
+    {
+      "path": "prime-power-periods-v3.receipt.json",
+      "status": "PASS_PRIME_POWER_PERIODS",
+      "sha256": "d0083388a84ae550d9d8388891b9c478d750e0f2a50994433a354e508a606c94"
+    },
+    {
+      "path": "prime-power-periods.receipt.json",
+      "status": "STOPPED",
+      "sha256": "71a595bd56acf2a0169016dec801ad8ba2a2a95f00289a66754930963887a793"
+    },
+    {
+      "path": "quotient-fiber-v2-v2.receipt.json",
+      "status": "PASS_QUOTIENT_FIBER_SLICE_V2",
+      "sha256": "fee7bdaa6e08a843925d4f20223472871e023542c9f5775e78522ace4f8abed4"
+    },
+    {
+      "path": "quotient-fiber.receipt.json",
+      "status": "STOPPED",
+      "sha256": "b3cbbe57eb9cdfa0e7b62448d3320f8ea9a37225b91a6e521089cf7d915592fb"
+    },
+    {
+      "path": "reduced-tables.receipt.json",
+      "status": "PASS_REDUCED_TABLES",
+      "sha256": "ee4933d0bc4736ad4dba354c02dbc438b95bebbcdcabce24ee391e67beb44b17"
+    },
+    {
+      "path": "replay-diagnostics-v3.receipt.json",
+      "status": "STOPPED",
+      "sha256": "ebd55352045c2db718c7585ae9778eefd0e8591a01afd68ad73ebe7d8c55aa8e"
+    },
+    {
+      "path": "residue-replay.receipt.json",
+      "status": "PASS_SIX_REPLAYS_RESIDUE_SLICE",
+      "sha256": "346a262e2ab403255d936d38514b61a3f613018f2f88c7e231cbe003b4b2fb8c"
+    },
+    {
+      "path": "residue-stratum.receipt.json",
+      "status": "PASS_RESIDUE_STRATUM",
+      "sha256": "e26be67c14d5562b53aa9ff2b7d110034f2df212b2dd16ebbc0cee3a11db381a"
+    },
+    {
+      "path": "restricted-audit.receipt.json",
+      "status": "PASS_RESTRICTED_KEY_AUDIT",
+      "sha256": "07f456b93f95461cad5a0648d8c4abaa3ec8e44864ed7759ee7e2ca2529d59c0"
+    },
+    {
+      "path": "restricted-retrieval.receipt.json",
+      "status": "PASS_TABLE_CACHE",
+      "sha256": "a86d34e34b3d8feaf33db84ba90fcb165744c8aaf8afc884c84ba6f1e1a35db1"
+    },
+    {
+      "path": "resume-lean.receipt.json",
+      "status": "PASS_LEAN_TOOLCHAIN_ONLY",
+      "sha256": "b6ae38b33f460ef67432caee85a2cf16bdc4a7e8ef28c7daca725d4776d1fba2"
+    },
+    {
+      "path": "scoped-heartbeat-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "2c7125bfb44b2634b75c82876751d41e0eb8f87d3e07adf8ab15b3e6e2353dad"
+    },
+    {
+      "path": "scoped-heartbeat.receipt.json",
+      "status": "STOPPED",
+      "sha256": "f491367d4025677b029ba65dcf8ae76346fb824a4295477fb97374701aa3614c"
+    },
+    {
+      "path": "serial-bootstrap.receipt.json",
+      "status": "STOPPED",
+      "sha256": "a2006a51e869b90b7ef49d0d960a16e829e765f00ede17f0dbaa08a4c1f1e0fe"
+    },
+    {
+      "path": "specific-periods.receipt.json",
+      "status": "STOPPED",
+      "sha256": "51549eff7505f04664eb9ca44066853ca8cc48481bcf77716a2594483c3abc25"
+    },
+    {
+      "path": "specific-v2-periods-v2.receipt.json",
+      "status": "PASS_SPECIFIC_PERIODS",
+      "sha256": "9ec243a7020de7b5fb572d4f042465cb3c4f19a138b13d4604c730454cbbe7a0"
+    },
+    {
+      "path": "specific-weights.receipt.json",
+      "status": "PASS_SPECIFIC_WEIGHTS",
+      "sha256": "2d1fc242bf5cca579c0dcc35f235beafebe205c0e476617d178d7d0b7d6de891"
+    },
+    {
+      "path": "stratum-cardinality.receipt.json",
+      "status": "STOPPED",
+      "sha256": "6a82ce0054b66656e2aab448412b1eeed293561d8f39000b92e75cf98a889cc7"
+    },
+    {
+      "path": "stratum-slice.receipt.json",
+      "status": "PASS_STRATUM_CARDINALITY_SLICE",
+      "sha256": "ac6804349938fbeda404adccbdc1e554020d9133b6dd92ca08fdc83822db4dc7"
+    },
+    {
+      "path": "table-proof.receipt.json",
+      "status": "STOPPED",
+      "sha256": "469a4faaf6c53c78edc0b4a111afcc9b5f1d22207669443e56f732b22a7057fc"
+    },
+    {
+      "path": "task-fiber-proof-v2.receipt.json",
+      "status": "PASS_TASK_UNIFORM_FIBER_SLICE_V2",
+      "sha256": "ff8e8ed8053db2a0737e4b469ed717950bbbbb7731334a65247b1accd8348ac8"
+    },
+    {
+      "path": "task-heartbeat.receipt.json",
+      "status": "STOPPED",
+      "sha256": "6cd5f444e7c8d24481b1e38a8f799fdcd4799c541591ceb008bcd1c36f40d951"
+    },
+    {
+      "path": "unit-replay.receipt.json",
+      "status": "PASS_UNIT_ACTION_SLICE",
+      "sha256": "fe698a98e480ead0f4e41d9b7ef855205b1f5436d7dd4514d81d18197822c9a5"
+    },
+    {
+      "path": "zmod-bridge-probe.receipt.json",
+      "status": "STOPPED",
+      "sha256": "40a1269728b0dd321d87594522e5cbbc9e8458be3a7a9cad0e472ca55cea1be5"
+    },
+    {
+      "path": "zmod-fixed-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "087c09ca16b14e9d0e6e4016524acdd1321d2460a5d88b14f7f6ee980775505c"
+    },
+    {
+      "path": "zmod-fixed-v2.receipt.json",
+      "status": "PASS_ZMOD_FIXED_V2",
+      "sha256": "c7ab7aa0854af63185165ca0bb5271a3295521aa0ac783bb597e73c7d122999a"
+    },
+    {
+      "path": "zmod-quotient-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "6315814566ce641b8cbe753709f00b4d7499f384765232ab7368f3ae81126db5"
+    },
+    {
+      "path": "zmod-quotient-v2.receipt.json",
+      "status": "PASS_ZMOD_QUOTIENT_V2",
+      "sha256": "332f26b186d4c095f4584e1f5e95a3c8454e7cadd327a1c398d3a516d21dd458"
+    },
+    {
+      "path": "zmod-strata-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "b4213d39f0674931c9a45d42c3b6c480b771a9ab0c2d05391c23aa6cfff771d0"
+    },
+    {
+      "path": "zmod-strata-v2.receipt.json",
+      "status": "PASS_ZMOD_STRATA_V2",
+      "sha256": "d8c13aa3d77a7a18db12b7def2aa0541e263fdc82536327eb959afa8fdb10635"
+    },
+    {
+      "path": "zmod-unit-v1.receipt.json",
+      "status": "STOPPED",
+      "sha256": "4b372d1483c76c5a57fc1a9a5ba9fd5e9024f8e368000d385007791eb830502a"
+    },
+    {
+      "path": "zmod-unit-v2.receipt.json",
+      "status": "STOPPED",
+      "sha256": "c466ad001ed1bf7605ed2e05555f0626c01081fb6a77b8d6ba1a4f507f10c08b"
+    },
+    {
+      "path": "zmod-unit-v3.receipt.json",
+      "status": "PASS_ZMOD_UNIT_V3",
+      "sha256": "b3e3daae3d70d95a069f815e90611faea778fd45265bbf83a40eac2ea082cf99"
+    }
+  ],
+  "scope": "Public curated extract. Original receipts and private machine evidence preserved locally. Verify release digests separately."
+}
