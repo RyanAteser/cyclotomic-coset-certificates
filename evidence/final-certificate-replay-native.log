@@ -1,0 +1,283 @@
+EXACT_PROJECT_INDEX Clamp 7
+EXACT_PROJECT_INDEX ReducedTables 35
+EXACT_PROJECT_INDEX PrimePowerLiftV2 18
+EXACT_PROJECT_INDEX PrimePowerPeriodsV3 23
+EXACT_PROJECT_INDEX SpecificPeriodsV2 16
+EXACT_PROJECT_INDEX ResidueStratum 9
+EXACT_PROJECT_INDEX StratumCoordinatesV2 13
+EXACT_PROJECT_INDEX ArithmeticWeights 32
+EXACT_PROJECT_INDEX SpecificWeights 35
+EXACT_PROJECT_INDEX StratumCardinalitySlice 1
+EXACT_PROJECT_INDEX ZModUnitV3 19
+EXACT_PROJECT_INDEX ZModStrataV2 6
+EXACT_PROJECT_INDEX ZModQuotientV2 16
+EXACT_PROJECT_INDEX FinalCountV3 12
+EXACT_PROJECT_INDEX FinalRectV3 5
+EXACT_PROJECT_INDEX FinalQ3V3 5
+EXACT_PROJECT_INDEX FinalRemainingV3 20
+POSITIVE_INDUCTIVE_CONTROL_PASS
+NEGATIVE_INDUCTIVE_REJECTED other arg #1 of 'ReplayControl.Negative.mk' has a non positive occurrence of the datatypes being declared
+FAMILY_CHECKED [Semigroup] generated=3
+FAMILY_CHECKED [NPow] generated=3
+FAMILY_CHECKED [Monoid] generated=3
+FAMILY_CHECKED [ZPow] generated=3
+FAMILY_CHECKED [DivInvMonoid] generated=3
+FAMILY_CHECKED [Group] generated=3
+FAMILY_CHECKED [Finset] generated=3
+FAMILY_CHECKED [SetLike] generated=3
+FAMILY_CHECKED [Fintype] generated=3
+FAMILY_CHECKED [InvOneClass] generated=3
+FAMILY_CHECKED [DivInvOneMonoid] generated=3
+FAMILY_CHECKED [MulOne] generated=3
+FAMILY_CHECKED [MulOneClass] generated=3
+FAMILY_CHECKED [Subsemigroup] generated=3
+FAMILY_CHECKED [Submonoid] generated=3
+FAMILY_CHECKED [DivisionMonoid] generated=3
+FAMILY_CHECKED [InvolutiveInv] generated=3
+FAMILY_CHECKED [Subgroup] generated=3
+FAMILY_CHECKED [Equiv] generated=3
+FAMILY_CHECKED [EquivLike] generated=3
+FAMILY_CHECKED [DFunLike] generated=3
+FAMILY_CHECKED [EmbeddingLike] generated=3
+FAMILY_CHECKED [Function.Embedding] generated=3
+FAMILY_CHECKED [SemigroupAction] generated=3
+FAMILY_CHECKED [MulAction] generated=3
+FAMILY_CHECKED [InvMemClass] generated=3
+FAMILY_CHECKED [MulMemClass] generated=3
+FAMILY_CHECKED [OneMemClass] generated=3
+FAMILY_CHECKED [SubmonoidClass] generated=3
+FAMILY_CHECKED [SubgroupClass] generated=3
+FAMILY_CHECKED [Finite] generated=3
+FAMILY_CHECKED [Infinite] generated=3
+FAMILY_CHECKED [Preorder] generated=3
+FAMILY_CHECKED [PartialOrder] generated=3
+FAMILY_CHECKED [SemilatticeInf] generated=3
+FAMILY_CHECKED [SemilatticeSup] generated=3
+FAMILY_CHECKED [Lattice] generated=3
+FAMILY_CHECKED [DistribLattice] generated=3
+FAMILY_CHECKED [LinearOrder] generated=3
+FAMILY_CHECKED [IsEmpty] generated=3
+FAMILY_CHECKED [Lean.Meta.FastSubsingleton] generated=3
+FAMILY_CHECKED [AddSemigroup] generated=3
+FAMILY_CHECKED [NSMul] generated=3
+FAMILY_CHECKED [AddMonoid] generated=3
+FAMILY_CHECKED [AddCommMonoid] generated=3
+FAMILY_CHECKED [Semiring] generated=3
+FAMILY_CHECKED [CommSemiring] generated=3
+FAMILY_CHECKED [CommMonoid] generated=3
+FAMILY_CHECKED [NonUnitalNonAssocSemiring] generated=3
+FAMILY_CHECKED [NonUnitalSemiring] generated=3
+FAMILY_CHECKED [NonUnitalCommSemiring] generated=3
+FAMILY_CHECKED [CommMagma] generated=3
+FAMILY_CHECKED [CommSemigroup] generated=3
+FAMILY_CHECKED [NonUnitalNonAssocCommSemiring] generated=3
+FAMILY_CHECKED [SemigroupWithZero] generated=3
+FAMILY_CHECKED [AddZero] generated=3
+FAMILY_CHECKED [AddZeroClass] generated=3
+FAMILY_CHECKED [IsLeftCancelAdd] generated=3
+FAMILY_CHECKED [AddCancelCommMonoid] generated=3
+FAMILY_CHECKED [MulZeroClass] generated=3
+FAMILY_CHECKED [Distrib] generated=3
+FAMILY_CHECKED [NonAssocSemiring] generated=3
+FAMILY_CHECKED [MulZeroOneClass] generated=3
+FAMILY_CHECKED [AddMonoidWithOne] generated=3
+FAMILY_CHECKED [AddCommMonoidWithOne] generated=3
+FAMILY_CHECKED [MonoidWithZero] generated=3
+FAMILY_CHECKED [LeftDistribClass] generated=3
+FAMILY_CHECKED [ZSMul] generated=3
+FAMILY_CHECKED [SubNegMonoid] generated=3
+FAMILY_CHECKED [AddGroup] generated=3
+FAMILY_CHECKED [AddCommGroup] generated=3
+FAMILY_CHECKED [SubtractionMonoid] generated=3
+FAMILY_CHECKED [SubtractionCommMonoid] generated=3
+FAMILY_CHECKED [AddCommSemigroup] generated=3
+FAMILY_CHECKED [AddCommMagma] generated=3
+FAMILY_CHECKED [NonUnitalNonAssocRing] generated=3
+FAMILY_CHECKED [NonUnitalRing] generated=3
+FAMILY_CHECKED [NonUnitalCommRing] generated=3
+FAMILY_CHECKED [Ring] generated=3
+FAMILY_CHECKED [AddGroupWithOne] generated=3
+FAMILY_CHECKED [CommRing] generated=3
+FAMILY_CHECKED [RightDistribClass] generated=3
+FAMILY_CHECKED [NegZeroClass] generated=3
+FAMILY_CHECKED [SubNegZeroMonoid] generated=3
+FAMILY_CHECKED [InvolutiveNeg] generated=3
+FAMILY_CHECKED [NonUnitalNonAssocCommRing] generated=3
+FAMILY_CHECKED [PreOpposite] generated=3
+FAMILY_CHECKED [InfSet] generated=3
+FAMILY_CHECKED [SupSet] generated=3
+FAMILY_CHECKED [Bot] generated=3
+FAMILY_CHECKED [OrderBot] generated=3
+FAMILY_CHECKED [Top] generated=3
+FAMILY_CHECKED [OrderTop] generated=3
+FAMILY_CHECKED [BoundedOrder] generated=3
+FAMILY_CHECKED [CompleteLattice] generated=3
+FAMILY_CHECKED [CompleteSemilatticeInf] generated=3
+FAMILY_CHECKED [Compl] generated=3
+FAMILY_CHECKED [HImp] generated=3
+FAMILY_CHECKED [CompleteBooleanAlgebra] generated=3
+FAMILY_CHECKED [CompleteAtomicBooleanAlgebra] generated=3
+FAMILY_CHECKED [BooleanAlgebra] generated=3
+FAMILY_CHECKED [GeneralizedHeytingAlgebra] generated=3
+FAMILY_CHECKED [HeytingAlgebra] generated=3
+FAMILY_CHECKED [HNot] generated=3
+FAMILY_CHECKED [BiheytingAlgebra] generated=3
+FAMILY_CHECKED [GeneralizedBooleanAlgebra] generated=3
+FAMILY_CHECKED [GeneralizedCoheytingAlgebra] generated=3
+FAMILY_CHECKED [IsCompl] generated=3
+FAMILY_CHECKED [HasQuotient] generated=3
+FAMILY_CHECKED [MulEquiv] generated=3
+FAMILY_CHECKED [MulEquivClass] generated=3
+FAMILY_CHECKED [MulHomClass] generated=3
+FAMILY_CHECKED [OneHomClass] generated=3
+FAMILY_CHECKED [MonoidHomClass] generated=3
+FAMILY_CHECKED [AddEquiv] generated=3
+FAMILY_CHECKED [OneHom] generated=3
+FAMILY_CHECKED [MonoidHom] generated=3
+FAMILY_CHECKED [ZeroHom] generated=3
+FAMILY_CHECKED [AddMonoidHom] generated=3
+FAMILY_CHECKED [AddEquivClass] generated=3
+FAMILY_CHECKED [ZeroHomClass] generated=3
+FAMILY_CHECKED [AddHomClass] generated=3
+FAMILY_CHECKED [AddMonoidHomClass] generated=3
+FAMILY_CHECKED [MulHom] generated=3
+FAMILY_CHECKED [AddHom] generated=3
+FAMILY_CHECKED [NegMemClass] generated=3
+FAMILY_CHECKED [ZeroMemClass] generated=3
+FAMILY_CHECKED [AddMemClass] generated=3
+FAMILY_CHECKED [AddSubmonoidClass] generated=3
+FAMILY_CHECKED [AddSubgroupClass] generated=3
+FAMILY_CHECKED [AddSubsemigroup] generated=3
+FAMILY_CHECKED [AddSubmonoid] generated=3
+FAMILY_CHECKED [AddSubgroup] generated=3
+FAMILY_CHECKED [HVAdd] generated=3
+FAMILY_CHECKED [VAdd] generated=3
+FAMILY_CHECKED [AddSemigroupAction] generated=3
+FAMILY_CHECKED [AddAction] generated=3
+FAMILY_CHECKED [AddSubgroup.Normal] generated=3
+FAMILY_CHECKED [AddCon] generated=3
+FAMILY_CHECKED [AddUnits] generated=3
+FAMILY_CHECKED [IsMulCommutative] generated=3
+FAMILY_CHECKED [Subgroup.Normal] generated=3
+FAMILY_CHECKED [Con] generated=3
+FAMILY_CHECKED [Units] generated=3
+FAMILY_CHECKED [IsAddCommutative] generated=3
+FAMILY_CHECKED [IsRightCancelAdd] generated=3
+FAMILY_CHECKED [AddLeftCancelMonoid] generated=3
+FAMILY_CHECKED [AddCancelMonoid] generated=3
+FAMILY_CHECKED [AddRightCancelMonoid] generated=3
+FAMILY_CHECKED [AddRightCancelSemigroup] generated=3
+FAMILY_CHECKED [RelIso] generated=3
+FAMILY_CHECKED [RelEmbedding] generated=3
+FAMILY_CHECKED [CharP] generated=3
+FAMILY_CHECKED [CanLift] generated=3
+FAMILY_CHECKED [CharZero] generated=3
+FAMILY_CHECKED [RingHom] generated=3
+FAMILY_CHECKED [RingHomClass] generated=3
+FAMILY_CHECKED [CompleteSemilatticeSup] generated=3
+FAMILY_CHECKED [IsConcreteLE] generated=3
+DUPLICATE_SUBSUMPTION Function.IsFixedPt.eq_1 Mathlib.Order.OmegaCompletePartialOrder -> Mathlib.Dynamics.PeriodicPts.Defs
+DUPLICATE_OWNER_SELECTION Function.IsFixedPt.eq_1 candidates=#[Mathlib.Dynamics.PeriodicPts.Defs, Mathlib.Order.OmegaCompletePartialOrder] reachable=[Mathlib.Order.OmegaCompletePartialOrder, Mathlib.Dynamics.PeriodicPts.Defs] chosen=Mathlib.Dynamics.PeriodicPts.Defs
+EXTRA_ROOT Function.isPeriodicPt_iff_minimalPeriod_dvd
+EXTRA_ROOT MulAction.pow_smul_eq_iff_minimalPeriod_dvd
+EXTRA_ROOT Equiv.sigmaFiberEquiv
+EXTRA_ROOT Equiv.sigmaEquivProdOfEquiv
+EXTRA_ROOT Nat.card_congr
+FAMILY_CHECKED [Unique] generated=3
+FAMILY_CHECKED [OrderRingHom] generated=3
+FAMILY_CHECKED [Nontrivial] generated=3
+FAMILY_CHECKED [IsLeftCancelMulZero] generated=3
+FAMILY_CHECKED [IsRightCancelMulZero] generated=3
+FAMILY_CHECKED [IsCancelMulZero] generated=3
+FAMILY_CHECKED [IsDomain] generated=3
+FAMILY_CHECKED [NoZeroDivisors] generated=3
+FAMILY_CHECKED [CommMonoidWithZero] generated=3
+FAMILY_CHECKED [ExistsAddOfLE] generated=3
+FAMILY_CHECKED [CanonicallyOrderedAdd] generated=3
+FAMILY_CHECKED [WithBot.LT] generated=4
+FAMILY_CHECKED [WithBot.LE] generated=4
+FAMILY_CHECKED [IsBotZeroClass] generated=3
+FAMILY_CHECKED [MonoidWithZeroHom] generated=3
+FAMILY_CHECKED [MonoidWithZeroHomClass] generated=3
+FAMILY_CHECKED [NonemptyChain] generated=3
+FAMILY_CHECKED [ChainCompletePartialOrder] generated=3
+FAMILY_CHECKED [OrderHom] generated=3
+FAMILY_CHECKED [Order.Frame] generated=3
+FAMILY_CHECKED [CompleteDistribLattice] generated=3
+FAMILY_CHECKED [CoheytingAlgebra] generated=3
+FAMILY_CHECKED [SuccOrder] generated=3
+FAMILY_CHECKED [ZeroLEOneClass] generated=3
+FAMILY_CHECKED [MulPosMono] generated=3
+FAMILY_CHECKED [PosMulMono] generated=3
+FAMILY_CHECKED [IsOrderedAddMonoid] generated=3
+FAMILY_CHECKED [IsOrderedRing] generated=3
+FAMILY_CHECKED [NoMaxOrder] generated=3
+FAMILY_CHECKED [Nat.AtLeastTwo] generated=3
+FAMILY_CHECKED [IsWellFounded] generated=3
+FAMILY_CHECKED [ChainClosure] generated=4
+FAMILY_CHECKED [UsesSetNotationForOrder] generated=3
+FAMILY_CHECKED [InitialSeg] generated=3
+DUPLICATE_SUBSUMPTION Function.Surjective.eq_1 Mathlib.Data.Sigma.Basic -> Mathlib.Algebra.GroupWithZero.WithZero
+DUPLICATE_OWNER_SELECTION Function.Surjective.eq_1 candidates=#[Mathlib.Algebra.GroupWithZero.WithZero, Mathlib.Data.Sigma.Basic] reachable=[Mathlib.Data.Sigma.Basic, Mathlib.Algebra.GroupWithZero.WithZero] chosen=Mathlib.Algebra.GroupWithZero.WithZero
+FAMILY_CHECKED [CovariantClass] generated=3
+FAMILY_CHECKED [IsTrans] generated=3
+FAMILY_CHECKED [LinearOrderedAddCommMonoidWithTop] generated=3
+FAMILY_CHECKED [AddLeftCancelSemigroup] generated=3
+EXTRA_ROOT Nat.card_prod
+EXTRA_ROOT Nat.card_fin
+EXTRA_ROOT Nat.equivFinOfCardPos
+EXTRA_ROOT MulAction.orbitRel.Quotient
+EXTRA_ROOT MulAction.orbitRel_apply
+LOW_CAP_TIMEOUT_CONTROL_PASS cost=0
+EXACT_PREVIOUS_TIMEOUT_ACCEPTED cost=0 cumulativeBefore=2843699 cumulativeAfter=2843702
+EXTRA_ROOT Equiv.subtypeEquivRight
+EXTRA_ROOT Nat.card_eq_fintype_card
+FORGED_PROOF_REJECTED declTypeMismatch
+MISSING_DEPENDENCY_REJECTED unknownConstant
+AXIOMS #[Quot.sound, Classical.choice, propext]
+EXACT_FULL_REPLAY_PASS MulAction.minimalPeriod_eq_card declarations=4589 families=197 audited=5639 duplicateResolutions=2
+PROJECT_EXACT_REPLAY_PASS CyclotomicCosets.uniform_fibers_equiv audited=6378 axioms=#[Quot.sound, Classical.choice, propext]
+PROJECT_EXACT_REPLAY_PASS CyclotomicCosets.uniform_fibers_card audited=6430 axioms=#[Quot.sound, Classical.choice, propext]
+PROJECT_EXACT_REPLAY_PASS CyclotomicCosets.minimalPeriod_of_exact_divisibility audited=726 axioms=#[Quot.sound, Classical.choice, propext]
+PROJECT_EXACT_REPLAY_PASS CyclotomicCosets.quotient_fiber_card audited=6357 axioms=#[Quot.sound, Classical.choice, propext]
+PROJECT_EXACT_REPLAY_PASS CyclotomicCosets.orbit_quotient_fiber_card audited=6439 axioms=#[Quot.sound, Classical.choice, propext]
+PROJECT_EXACT_REPLAY_PASS CyclotomicCosets.uniform_orbit_quotient_card audited=6525 axioms=#[Quot.sound, Classical.choice, propext]
+SIX_PROJECT_REPLAYS_PASS
+FAMILY_CHECKED [NonAssocRing] generated=3
+FAMILY_CHECKED [NonAssocCommRing] generated=3
+FAMILY_CHECKED [AddCommGroupWithOne] generated=3
+FAMILY_CHECKED [HasDistribNeg] generated=3
+FAMILY_CHECKED [SProd] generated=3
+FAMILY_CHECKED [LeftCommutative] generated=3
+FAMILY_CHECKED [Irreducible] generated=3
+FAMILY_CHECKED [RingEquiv] generated=3
+FAMILY_CHECKED [NonUnitalRingHomClass] generated=3
+FAMILY_CHECKED [IsLeftCancelMul] generated=3
+FAMILY_CHECKED [LeftCancelMonoid] generated=3
+FAMILY_CHECKED [IsRightCancelMul] generated=3
+FAMILY_CHECKED [CancelMonoid] generated=3
+FAMILY_CHECKED [RightCancelMonoid] generated=3
+FAMILY_CHECKED [RightCancelSemigroup] generated=3
+FAMILY_CHECKED [RightCommutative] generated=3
+FAMILY_CHECKED [OrderedSub] generated=3
+FAMILY_CHECKED [ContravariantClass] generated=3
+FAMILY_CHECKED [PosMulReflectLT] generated=3
+FAMILY_CHECKED [MulPosStrictMono] generated=3
+FAMILY_CHECKED [PosMulStrictMono] generated=3
+FAMILY_CHECKED [IsOrderedCancelAddMonoid] generated=3
+FAMILY_CHECKED [IsStrictOrderedRing] generated=3
+FAMILY_CHECKED [MulPosReflectLE] generated=3
+FAMILY_CHECKED [MulPosReflectLT] generated=3
+FAMILY_CHECKED [PosMulReflectLE] generated=3
+FAMILY_CHECKED [LinearOrderedCommMonoidWithZero] generated=3
+FAMILY_CHECKED [AddLeftReflectLE] generated=3
+DUPLICATE_SUBSUMPTION Function.onFun.eq_1 Mathlib.Algebra.BigOperators.Group.Finset.Basic -> Mathlib.Data.Finset.Sigma
+DUPLICATE_SUBSUMPTION Function.onFun.eq_1 Mathlib.Data.Finset.Sigma -> Mathlib.Data.List.Permutation
+DUPLICATE_OWNER_SELECTION Function.onFun.eq_1 candidates=#[Mathlib.Algebra.BigOperators.Group.Finset.Basic, Mathlib.Data.Finset.Sigma, Mathlib.Data.List.Permutation] reachable=[Mathlib.Algebra.BigOperators.Group.Finset.Basic, Mathlib.Data.Finset.Sigma, Mathlib.Data.List.Permutation] chosen=Mathlib.Data.List.Permutation
+FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_3 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]
+FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_7 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]
+FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_9 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]
+FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_11 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]
+FINAL_CERTIFICATE_REPLAY_PASS CyclotomicCosets.orbit_count_13 audited=10590 axioms=#[Quot.sound, Classical.choice, propext]
+ALL_FIVE_FINAL_CERTIFICATES_REPLAY_PASS
+RESIDUE_SLICE_EXPORTED declarations=6208 families=225
